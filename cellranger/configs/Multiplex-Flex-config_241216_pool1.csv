@@ -1,0 +1,18 @@
+[gene-expression]
+ref,/home/cnio.es/agalvand/Desktop/AG/TFM/ref/Mus_musculus_LACZ_YFP_v2
+probe-set,/home/cnio.es/agalvand/Desktop/AG/TFM/ref/Chromium_Mouse_Transcriptome_Probe_Set_YGFP_LACZ.csv
+chemistry,MFRP
+create-bam,false
+
+[libraries]
+fastq_id,fastqs,feature_types
+brQ426-pool1,/home/cnio.es/agalvand/Desktop/AG/TFM/raw/·brosas_scGEX-fx_241216,Gene Expression
+
+[samples]
+sample_id,probe_barcode_ids
+
+
+MMZ0975,BC001
+MLK4199-APC,BC002
+MLK4199-DN,BC003
+MLK4199-Epcam,BC004

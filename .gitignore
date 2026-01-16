@@ -1,0 +1,13 @@
+# Archivos CellRanger GRANDES (>100MB)
+cellranger/*.fa
+cellranger/*.gtf
+
+# Outputs reproducibles
+cellranger/outs/
+cellranger/raw/
+cellranger/*.bam
+
+# Outputs reproducibles
+__pycache__/
+*.log
+*.ipynb_checkpoints/

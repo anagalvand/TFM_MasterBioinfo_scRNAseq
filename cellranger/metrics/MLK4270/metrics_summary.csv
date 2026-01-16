@@ -1,0 +1,54 @@
+Category,Library Type,Grouped By,Group Name,Metric Name,Metric Value
+Cells,Gene Expression,,,Cells,"4,891"
+Cells,Gene Expression,,,Confidently mapped reads in cells,63.9%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA,0.9%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,2
+Cells,Gene Expression,,,Mean reads per cell,"13,736"
+Cells,Gene Expression,,,Median UMI counts per cell,826
+Cells,Gene Expression,,,Median genes per cell,669
+Cells,Gene Expression,,,Number of reads from cells called from this sample,"67,184,713"
+Cells,Gene Expression,,,Reads confidently mapped to filtered probe set,93.1%
+Cells,Gene Expression,,,Reads confidently mapped to probe set,98.1%
+Cells,Gene Expression,,,Reads half-mapped to probe set,0.3%
+Cells,Gene Expression,,,Reads mapped to probe set,99.3%
+Cells,Gene Expression,,,Reads split-mapped to probe set,1.0%
+Cells,Gene Expression,,,Total genes detected,"15,625"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in other samples,"24,247 (83.2%)"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in this sample,"4,891 (16.8%)"
+Library,Gene Expression,,,Estimated UMIs from genomic DNA,0.3%
+Library,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,3
+Library,Gene Expression,Fastq ID,agQ356b,Number of reads,"412,149,076"
+Library,Gene Expression,Fastq ID,agQ356b,Number of short reads skipped,0
+Library,Gene Expression,Fastq ID,agQ356b,Q30 GEM barcodes,95.8%
+Library,Gene Expression,Fastq ID,agQ356b,Q30 RNA read,96.9%
+Library,Gene Expression,Fastq ID,agQ356b,Q30 UMI,97.2%
+Library,Gene Expression,Fastq ID,agQ356b,Q30 barcodes,96.2%
+Library,Gene Expression,Fastq ID,agQ356b,Q30 probe barcodes,96.9%
+Library,Gene Expression,Physical library ID,GEX_1,Cells,"29,138"
+Library,Gene Expression,Physical library ID,GEX_1,Confidently mapped reads in cells,74.5%
+Library,Gene Expression,Physical library ID,GEX_1,Fraction of initial cell barcodes passing high occupancy GEM filtering,99.9%
+Library,Gene Expression,Physical library ID,GEX_1,Mean reads per cell,"14,145"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads,"412,149,076"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads in the library,"412,149,076"
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to filtered probe set,91.5%
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to probe set,93.3%
+Library,Gene Expression,Physical library ID,GEX_1,Reads half-mapped to probe set,1.6%
+Library,Gene Expression,Physical library ID,GEX_1,Reads mapped to probe set,97.9%
+Library,Gene Expression,Physical library ID,GEX_1,Reads split-mapped to probe set,3.0%
+Library,Gene Expression,Physical library ID,GEX_1,Sequencing saturation,87.7%
+Library,Gene Expression,Physical library ID,GEX_1,Valid GEM barcodes,98.2%
+Library,Gene Expression,Physical library ID,GEX_1,Valid UMIs,99.9%
+Library,Gene Expression,Physical library ID,GEX_1,Valid barcodes,95.1%
+Library,Gene Expression,Physical library ID,GEX_1,Valid probe barcodes,96.5%
+Library,Gene Expression,Probe barcode ID,BC001,Cells per probe barcode,"13,435 (46.1%)"
+Library,Gene Expression,Probe barcode ID,BC001,Sample ID,MLK4291-3-6
+Library,Gene Expression,Probe barcode ID,BC001,UMIs per probe barcode,"15,469,498 (33.6%)"
+Library,Gene Expression,Probe barcode ID,BC002,Cells per probe barcode,"9,040 (31.0%)"
+Library,Gene Expression,Probe barcode ID,BC002,Sample ID,MLK4336-8
+Library,Gene Expression,Probe barcode ID,BC002,UMIs per probe barcode,"11,110,655 (24.1%)"
+Library,Gene Expression,Probe barcode ID,BC003,Cells per probe barcode,"4,891 (16.8%)"
+Library,Gene Expression,Probe barcode ID,BC003,Sample ID,MLK4270
+Library,Gene Expression,Probe barcode ID,BC003,UMIs per probe barcode,"12,551,833 (27.2%)"
+Library,Gene Expression,Probe barcode ID,BC004,Cells per probe barcode,"1,772 (6.1%)"
+Library,Gene Expression,Probe barcode ID,BC004,Sample ID,ADK4531
+Library,Gene Expression,Probe barcode ID,BC004,UMIs per probe barcode,"6,909,706 (15.0%)"

@@ -1,0 +1,17 @@
+total_raw_counts,2064943.000
+total_output_counts,1787021.000
+total_counts_removed,277922.000
+fraction_counts_removed,0.135
+total_raw_counts_in_cells,2064943.000
+total_counts_removed_from_cells,277922.000
+fraction_counts_removed_from_cells,0.135
+average_counts_removed_per_cell,34.401
+target_fpr,0.010
+expected_cells,3000.000
+found_cells,8079.000
+output_average_counts_per_cell,221.193
+ratio_of_found_cells_to_expected_cells,2.693
+found_empties,6921.000
+fraction_of_analyzed_droplets_that_are_nonempty,0.539
+convergence_indicator,2.327
+overall_change_in_train_elbo,25.810

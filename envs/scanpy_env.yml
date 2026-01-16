@@ -1,0 +1,72 @@
+name: scanpy_env2_clean
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # === Python base ===
+  - python=3.10.16
+  - pip
+  - numpy=1.26.4
+  - pandas=2.2.3
+  - scipy=1.15.2
+  - numba=0.61.0
+  - pytz=2024.1
+  - python-dateutil=2.9.0.post0
+
+  # === Single-cell essentials  ===
+  - anndata=0.11.3
+  - scanpy=1.11.0
+  - cellbender=0.3.0
+  - umap-learn=0.5.7
+  - leidenalg=0.10.2
+  - louvain=0.8.2
+  - doubletdetection=4.3.0.post1
+  - celltypist=1.6.3
+  - mudata=0.3.1
+  # Optional for batch integration:
+  - scanorama=1.7.4
+  - harmonypy=0.0.10
+
+  # === Machine Learning / Deep Learning ===
+  - torch=2.4.1
+  - pytorch-lightning=2.5.0
+  # Optional numerical backends:
+  - jax=0.4.35
+  - jaxlib=0.5.1
+  - fbpca=1.0
+
+  # === Visualization (opcional) ===
+  - matplotlib=3.10.1
+  - seaborn=0.13.2
+  # Optional enhancements:
+  - adjusttext==1.3.0
+  - matplotlib-venn==1.1.2
+
+  # === HDF5 / Storage ===
+  - h5py=3.13.0
+  - tables=3.10.1
+
+  # === Jupyter / Notebook (opcional) ===
+  - jupyter
+  - jupyterlab
+  # Optional notebook extensions:
+  # - ipywidgets
+  # - widgetsnbextension
+  # - nbconvert
+  # - nbclient
+  # - nbformat
+
+  # === Pip packages (Single-cell optional / analysis) ===
+  - pip:
+      # Optional analytical tools:
+      # - bbknn==1.6.0
+      # - python-igraph==0.11.5
+      # - fbpca==1.0
+      # - scanorama==1.7.4
+      # - harmonypy==0.0.10
+      # - adjusttext==1.3.0
+      # - legendkit==0.3.5
+      # - python-annoy==1.17.3
+
+

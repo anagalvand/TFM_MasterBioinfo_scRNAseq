@@ -1,0 +1,18 @@
+[gene-expression]
+ref,/home/cnio.es/agalvand/Desktop/AG/TFM/ref/Mus_musculus_LACZ_YFP_v2
+probe-set,/home/cnio.es/agalvand/Desktop/AG/TFM/ref/Chromium_Mouse_Transcriptome_Probe_Set_YGFP_LACZ.csv
+chemistry,MFRP
+create-bam,false
+
+[libraries]
+fastq_id,fastqs,feature_types
+agQ356b,/home/cnio.es/agalvand/Desktop/AG/TFM/raw/·agalvand_scGEX-fx_240612,Gene Expression
+
+[samples]
+sample_id,probe_barcode_ids
+
+
+MLK4291-3-6,BC001
+MLK4336-8,BC002
+MLK4270,BC003
+ADK4531,BC004

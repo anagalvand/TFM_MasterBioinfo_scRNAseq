@@ -1,0 +1,54 @@
+Category,Library Type,Grouped By,Group Name,Metric Name,Metric Value
+Cells,Gene Expression,,,Cells,"3,638"
+Cells,Gene Expression,,,Confidently mapped reads in cells,58.0%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA,7.8%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,3
+Cells,Gene Expression,,,Mean reads per cell,"23,345"
+Cells,Gene Expression,,,Median UMI counts per cell,297
+Cells,Gene Expression,,,Median genes per cell,200
+Cells,Gene Expression,,,Number of reads from cells called from this sample,"84,927,527"
+Cells,Gene Expression,,,Reads confidently mapped to filtered probe set,92.9%
+Cells,Gene Expression,,,Reads confidently mapped to probe set,95.3%
+Cells,Gene Expression,,,Reads half-mapped to probe set,0.6%
+Cells,Gene Expression,,,Reads mapped to probe set,99.2%
+Cells,Gene Expression,,,Reads split-mapped to probe set,3.4%
+Cells,Gene Expression,,,Total genes detected,"18,050"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in other samples,"3,402 (48.3%)"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in this sample,"3,638 (51.7%)"
+Library,Gene Expression,,,Estimated UMIs from genomic DNA,5.3%
+Library,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,6
+Library,Gene Expression,Fastq ID,agQ389,Number of reads,"634,758,307"
+Library,Gene Expression,Fastq ID,agQ389,Number of short reads skipped,0
+Library,Gene Expression,Fastq ID,agQ389,Q30 GEM barcodes,95.0%
+Library,Gene Expression,Fastq ID,agQ389,Q30 RNA read,96.1%
+Library,Gene Expression,Fastq ID,agQ389,Q30 UMI,96.9%
+Library,Gene Expression,Fastq ID,agQ389,Q30 barcodes,95.1%
+Library,Gene Expression,Fastq ID,agQ389,Q30 probe barcodes,95.3%
+Library,Gene Expression,Physical library ID,GEX_1,Cells,"7,040"
+Library,Gene Expression,Physical library ID,GEX_1,Confidently mapped reads in cells,46.7%
+Library,Gene Expression,Physical library ID,GEX_1,Fraction of initial cell barcodes passing high occupancy GEM filtering,99.4%
+Library,Gene Expression,Physical library ID,GEX_1,Mean reads per cell,"90,165"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads,"634,758,307"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads in the library,"634,758,307"
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to filtered probe set,82.8%
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to probe set,84.4%
+Library,Gene Expression,Physical library ID,GEX_1,Reads half-mapped to probe set,5.4%
+Library,Gene Expression,Physical library ID,GEX_1,Reads mapped to probe set,95.8%
+Library,Gene Expression,Physical library ID,GEX_1,Reads split-mapped to probe set,6.0%
+Library,Gene Expression,Physical library ID,GEX_1,Sequencing saturation,97.8%
+Library,Gene Expression,Physical library ID,GEX_1,Valid GEM barcodes,97.5%
+Library,Gene Expression,Physical library ID,GEX_1,Valid UMIs,100.0%
+Library,Gene Expression,Physical library ID,GEX_1,Valid barcodes,89.7%
+Library,Gene Expression,Physical library ID,GEX_1,Valid probe barcodes,91.3%
+Library,Gene Expression,Probe barcode ID,BC001,Cells per probe barcode,"1,711 (24.3%)"
+Library,Gene Expression,Probe barcode ID,BC001,Sample ID,MLK4413
+Library,Gene Expression,Probe barcode ID,BC001,UMIs per probe barcode,"2,803,297 (24.9%)"
+Library,Gene Expression,Probe barcode ID,BC002,Cells per probe barcode,"3,638 (51.7%)"
+Library,Gene Expression,Probe barcode ID,BC002,Sample ID,MMZ768
+Library,Gene Expression,Probe barcode ID,BC002,UMIs per probe barcode,"2,994,262 (26.6%)"
+Library,Gene Expression,Probe barcode ID,BC003,Cells per probe barcode,"1,632 (23.2%)"
+Library,Gene Expression,Probe barcode ID,BC003,Sample ID,MLK4632
+Library,Gene Expression,Probe barcode ID,BC003,UMIs per probe barcode,"5,080,649 (45.1%)"
+Library,Gene Expression,Probe barcode ID,BC004,Cells per probe barcode,59 (0.8%)
+Library,Gene Expression,Probe barcode ID,BC004,Sample ID,MMZ894
+Library,Gene Expression,Probe barcode ID,BC004,UMIs per probe barcode,"369,911 (3.3%)"

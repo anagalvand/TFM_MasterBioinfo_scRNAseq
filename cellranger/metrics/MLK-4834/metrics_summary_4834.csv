@@ -1,0 +1,54 @@
+Category,Library Type,Grouped By,Group Name,Metric Name,Metric Value
+Cells,Gene Expression,,,Cells,"8,519"
+Cells,Gene Expression,,,Confidently mapped reads in cells,69.4%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA,2.3%
+Cells,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,2
+Cells,Gene Expression,,,Mean reads per cell,"3,393"
+Cells,Gene Expression,,,Median UMI counts per cell,200
+Cells,Gene Expression,,,Median genes per cell,64
+Cells,Gene Expression,,,Number of reads from cells called from this sample,"28,906,877"
+Cells,Gene Expression,,,Reads confidently mapped to filtered probe set,83.9%
+Cells,Gene Expression,,,Reads confidently mapped to probe set,85.2%
+Cells,Gene Expression,,,Reads half-mapped to probe set,2.1%
+Cells,Gene Expression,,,Reads mapped to probe set,99.1%
+Cells,Gene Expression,,,Reads split-mapped to probe set,11.8%
+Cells,Gene Expression,,,Total genes detected,"14,518"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in other samples,"14,762 (63.4%)"
+Cells,Gene Expression,Physical library ID,GEX_1,Cells detected in this sample,"8,519 (36.6%)"
+Library,Gene Expression,,,Estimated UMIs from genomic DNA,0.8%
+Library,Gene Expression,,,Estimated UMIs from genomic DNA per unspliced probe,3
+Library,Gene Expression,Fastq ID,agQ425pool1,Number of reads,"452,558,935"
+Library,Gene Expression,Fastq ID,agQ425pool1,Number of short reads skipped,0
+Library,Gene Expression,Fastq ID,agQ425pool1,Q30 GEM barcodes,94.8%
+Library,Gene Expression,Fastq ID,agQ425pool1,Q30 RNA read,96.0%
+Library,Gene Expression,Fastq ID,agQ425pool1,Q30 UMI,96.8%
+Library,Gene Expression,Fastq ID,agQ425pool1,Q30 barcodes,93.7%
+Library,Gene Expression,Fastq ID,agQ425pool1,Q30 probe barcodes,91.7%
+Library,Gene Expression,Physical library ID,GEX_1,Cells,"23,281"
+Library,Gene Expression,Physical library ID,GEX_1,Confidently mapped reads in cells,59.4%
+Library,Gene Expression,Physical library ID,GEX_1,Fraction of initial cell barcodes passing high occupancy GEM filtering,99.1%
+Library,Gene Expression,Physical library ID,GEX_1,Mean reads per cell,"19,439"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads,"452,558,935"
+Library,Gene Expression,Physical library ID,GEX_1,Number of reads in the library,"452,558,935"
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to filtered probe set,67.5%
+Library,Gene Expression,Physical library ID,GEX_1,Reads confidently mapped to probe set,69.0%
+Library,Gene Expression,Physical library ID,GEX_1,Reads half-mapped to probe set,16.1%
+Library,Gene Expression,Physical library ID,GEX_1,Reads mapped to probe set,92.8%
+Library,Gene Expression,Physical library ID,GEX_1,Reads split-mapped to probe set,7.8%
+Library,Gene Expression,Physical library ID,GEX_1,Sequencing saturation,89.3%
+Library,Gene Expression,Physical library ID,GEX_1,Valid GEM barcodes,97.3%
+Library,Gene Expression,Physical library ID,GEX_1,Valid UMIs,100.0%
+Library,Gene Expression,Physical library ID,GEX_1,Valid barcodes,76.9%
+Library,Gene Expression,Physical library ID,GEX_1,Valid probe barcodes,78.4%
+Library,Gene Expression,Probe barcode ID,BC001,Cells per probe barcode,"5,931 (25.5%)"
+Library,Gene Expression,Probe barcode ID,BC001,Sample ID,MLK-4738
+Library,Gene Expression,Probe barcode ID,BC001,UMIs per probe barcode,"10,960,822 (33.9%)"
+Library,Gene Expression,Probe barcode ID,BC002,Cells per probe barcode,"8,519 (36.6%)"
+Library,Gene Expression,Probe barcode ID,BC002,Sample ID,MLK-4834
+Library,Gene Expression,Probe barcode ID,BC002,UMIs per probe barcode,"3,771,836 (11.7%)"
+Library,Gene Expression,Probe barcode ID,BC003,Cells per probe barcode,"2,452 (10.5%)"
+Library,Gene Expression,Probe barcode ID,BC003,Sample ID,MLK-4839
+Library,Gene Expression,Probe barcode ID,BC003,UMIs per probe barcode,"2,595,874 (8.0%)"
+Library,Gene Expression,Probe barcode ID,BC004,Cells per probe barcode,"6,379 (27.4%)"
+Library,Gene Expression,Probe barcode ID,BC004,Sample ID,MLK-4929
+Library,Gene Expression,Probe barcode ID,BC004,UMIs per probe barcode,"14,996,469 (46.4%)"
